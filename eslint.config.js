@@ -4,7 +4,7 @@ const parser = require('@typescript-eslint/parser');
 const prettier = require('eslint-config-prettier');
 
 module.exports = [
-	{ ignores: ['dist/**'] },
+	{ ignores: ['dist/**', '.vscode-test/**'] },
 	{
 		files: ['**/*.ts'],
 		languageOptions: { parser },
