@@ -567,9 +567,13 @@
 		"browserslist": ">=4.28.7",
 		"baseline-browser-mapping": ">=2.11.0",
 		"uuid": "^14.0.3",
-		"**/@typescript-eslint/typescript-estree/minimatch": "11.0.1",
-		"**/@vscode/test-cli/minimatch": "11.0.1",
-		"**/c8/test-exclude/minimatch": "11.0.1",
-		"**/@vscode/test-cli/mocha/minimatch": "11.0.1"
+		"**/@types/minimatch/minimatch": "11.0.8",
+		"**/@typescript-eslint/typescript-estree/minimatch": "11.0.8",
+		"**/@vscode/test-cli/glob": "14.0.6",
+		"**/@vscode/test-cli/minimatch": "11.0.8",
+		"**/c8/test-exclude/glob": "14.0.6",
+		"**/c8/test-exclude/minimatch": "11.0.8",
+		"**/@vscode/test-cli/mocha/glob": "14.0.6",
+		"**/@vscode/test-cli/mocha/minimatch": "11.0.8"
 	}
 }

@@ -28,4 +28,16 @@ suite('Minimatch tooling', () => {
 			[included],
 		);
 	});
+
+	test('keeps glob matching available to the test runner and coverage', async () => {
+		const testCli = createRequire(require.resolve('@vscode/test-cli'));
+		const coverage = createRequire(testCli.resolve('c8/package.json'));
+		const testExclude = createRequire(coverage.resolve('test-exclude'));
+		const cwd = resolve(__dirname, '../../test');
+
+		for (const parent of [testCli, testExclude]) {
+			const { glob } = parent('glob');
+			assert.deepEqual(await glob('minimatchTooling.test.*', { cwd }), ['minimatchTooling.test.ts']);
+		}
+	});
 });
