@@ -9,7 +9,7 @@ suite('Glob tooling', () => {
 		const testExclude = createRequire(coverage.resolve('test-exclude'));
 		const cwd = resolve(__dirname, '../../test');
 
-		for (const parent of [testCli, testExclude]) {
+		for (const parent of [require, testCli, testExclude]) {
 			const { glob } = parent('glob');
 			assert.deepEqual(await glob('globTooling.test.ts', { cwd }), ['globTooling.test.ts']);
 		}
