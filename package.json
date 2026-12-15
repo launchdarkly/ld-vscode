@@ -74,7 +74,7 @@
 				"launchdarkly.enableAliases": {
 					"type": "boolean",
 					"default": true,
-					"markdownDescription": "Enable reading in flag aliases via [Code References](https://docs.launchdarkly.com/integrations/code-references). As of v3 of this extension, Code References is bundled with this extension."
+					"markdownDescription": "Enable reading in flag aliases via [Code References](https://launchdarkly.com/docs/home/flags/code-references?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs). As of v3 of this extension, Code References is bundled with this extension."
 				},
 				"launchdarkly.enableCodeLens": {
 					"type": "boolean",
@@ -104,7 +104,7 @@
 				"launchdarkly.streamUri": {
 					"type": "string",
 					"default": "https://stream.launchdarkly.com",
-					"markdownDescription": "LaunchDarkly stream URI. Change only if you are using the Relay Proxy. [More information](https://docs.launchdarkly.com/home/advanced/relay-proxy/using)"
+					"markdownDescription": "LaunchDarkly stream URI. Change only if you are using the Relay Proxy. [More information](https://launchdarkly.com/docs/sdk/relay-proxy/sdk-config?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs)"
 				}
 			}
 		},
@@ -467,7 +467,7 @@
 			},
 			{
 				"view": "launchdarklyFeatureFlags",
-				"contents": "In order to manage LaunchDarkly feature flags, you will need to sign in.\n Once signed in you can configure your project and environment. \n [Sign in](command:launchdarkly.signIn)\n[Read our docs](https://docs.launchdarkly.com/integrations/vscode) to learn more about how to use the LaunchDarkly extension.",
+				"contents": "In order to manage LaunchDarkly feature flags, you will need to sign in.\n Once signed in you can configure your project and environment. \n [Sign in](command:launchdarkly.signIn)\n[Read our docs](https://launchdarkly.com/docs/home/getting-started/vscode?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs) to learn more about how to use the LaunchDarkly extension.",
 				"when": "config.launchdarkly.globalDefault == 'off'"
 			}
 		]
@@ -476,7 +476,7 @@
 		"color": "#282828",
 		"theme": "dark"
 	},
-	"homepage": "https://docs.launchdarkly.com/integrations/vscode",
+	"homepage": "https://launchdarkly.com/docs/home/getting-started/vscode?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs",
 	"bugs": {
 		"url": "https://github.com/launchdarkly/ld-vscode/issues"
 	},

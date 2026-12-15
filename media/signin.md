@@ -1,2 +1,2 @@
 **API Token**
-Please read [Give your API Access Token the Required Permissions](https://docs.launchdarkly.com/integrations/vscode#give-your-api-access-token-the-required-permissions) to learn about scoping your token.
+Please read [Give your API Access Token the Required Permissions](https://launchdarkly.com/docs/home/getting-started/vscode?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs#give-your-api-access-token-the-required-permissions) to learn about scoping your token.

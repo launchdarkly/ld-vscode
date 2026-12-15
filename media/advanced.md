@@ -5,8 +5,8 @@
 [Check for .launchdarkly/coderefs.yaml]
 
 Setup:
-* [Integrating ld-find-code-refs with your toolchain](https://docs.launchdarkly.com/home/code/code-references#integrating-ld-find-code-refs-with-your-toolchain)
-* [Setup Aliases](https://docs.launchdarkly.com/home/code/code-references#finding-flag-aliases)
+* [Integrating ld-find-code-refs with your toolchain](https://launchdarkly.com/docs/home/flags/code-references?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs#integrating-ld-find-code-refs-with-your-toolchain)
+* [Setup Aliases](https://launchdarkly.com/docs/home/flags/code-references?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_docs#finding-flag-aliases)
 
 Code References configuration powers the Extension Flag Lens and Flags in File.
 

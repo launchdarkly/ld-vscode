@@ -18,7 +18,7 @@ The LaunchDarkly VS Code extension requires authentication using a **Personal Ac
 - **Permissions**: Your token must have permissions to perform actions available in the extension. Reader roles will be able to view flags but not perform any actions.
 - **Token scope**: The token should have access to the projects and environments you want to work with
 
-#### [Creating an Access Token](https://launchdarkly.com/docs/home/account/api-create#create-access-tokens)
+#### [Creating an Access Token](https://launchdarkly.com/docs/home/account/api-create?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_readme#create-access-tokens)
 
 
 #### Sign in:
@@ -42,10 +42,10 @@ The LaunchDarkly VS Code extension requires authentication using a **Personal Ac
 - [Flags in File](#flags-in-file)
 - [Flag Lens](#flag-lens)
 
-Read our official documentation about this extension at <https://docs.launchdarkly.com/integrations/vscode>
+Read our official documentation about this extension at <https://launchdarkly.com/docs/home/getting-started/vscode?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_readme>
 
 ### Hover
-Show LaunchDarkly feature flag information right in your code. Anywhere a feature flag key is wrapped in string delimiters or if your application leverages [Code References](https://docs.launchdarkly.com/home/code/code-references) you can find aliases throughout the code base and a informational hover will appear when you mouseover them.
+Show LaunchDarkly feature flag information right in your code. Anywhere a feature flag key is wrapped in string delimiters or if your application leverages [Code References](https://launchdarkly.com/docs/home/flags/code-references?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vscode&utm_content=ld_vscode_readme) you can find aliases throughout the code base and a informational hover will appear when you mouseover them.
 
 <img src="https://github.com/launchdarkly/ld-vscode/raw/beta/images/hover.png?raw=true" width="350px" height="250px" alt="Hover in code">
 
